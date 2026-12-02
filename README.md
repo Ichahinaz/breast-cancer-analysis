@@ -63,7 +63,13 @@ To run it locally instead, install the dependencies with `pip install -r require
 
 ## Data
 
-Add the dataset source and license here before publishing.
+The dataset (`BRCA.csv`) was downloaded from Kaggle:
+[Breast Cancer Dataset by amandam1](https://www.kaggle.com/amandam1/breastcancerdataset).
+
+- **License:** [CC0: Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)
+- **Content:** clinical and protein measurements for 334 patients (some versions of the file contain 7 additional empty rows).
+- **Provenance:** patient identifiers follow the TCGA format, but the original data collection is not documented on the Kaggle page. The meaning and scale of the Protein1 to Protein4 variables are also undocumented.
+- The raw data file is not included in this repository. Download it from the link above and place it in `data/raw/`.
 
 ## Tools
 
