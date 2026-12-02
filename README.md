@@ -12,6 +12,22 @@ An end-to-end statistical analysis in Python of a breast cancer patient dataset,
 - **Protein structure:** three protein pairs are significantly correlated after Holm correction (Protein2–Protein3: ρ = -0.35, Protein1–Protein2: ρ = 0.24, Protein1–Protein4: ρ = 0.23), with weak to moderate strength.
 
 With only 66 events and a short follow-up, this null result is limited evidence, not proof of no effect.
+## Key figures
+
+### The cohort
+![Patient status distribution](figures/01_patient_status.png)
+
+![Numeric distributions](figures/02_numeric_distributions.png)
+
+![Categorical distributions](figures/03_categorical_distributions.png)
+
+### Do Alive and Dead patients differ?
+![Numeric variables by status](figures/07_numeric_by_status.png)
+
+![Proportion of deaths by category](figures/08_pct_dead_by_category.png)
+
+### Relationships between proteins
+![Protein correlations](figures/06_protein_correlation.png)
 
 ## Methods
 
