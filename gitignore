@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+# Check the dataset license before publishing raw data
+data/raw/*
+!data/raw/.gitkeep
