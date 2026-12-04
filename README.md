@@ -29,6 +29,8 @@ With only 66 events and a short follow-up, this null result is limited evidence,
 ### Relationships between proteins
 ![Protein correlations](figures/06_protein_correlation.png)
 
+Full report: [reports/report.pdf](reports/report.pdf)
+
 ## Methods
 
 | Step | What was done |
