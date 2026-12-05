@@ -69,7 +69,7 @@ breast-cancer-analysis/
 
 The notebook is designed to run in [Google Colab](https://colab.research.google.com).
 
-1. Open `notebooks/analysis.ipynb` in Colab (File > Open notebook > GitHub, or upload it).
+1. Open `Breast_Cancer0.ipynb` in Colab (File > Open notebook > GitHub, or upload it).
 2. Upload the dataset to your Google Drive in `breast-cancer-analysis/data/raw/`.
 3. In the first cell, update `DATA_PATH` with the name of your file.
 4. Run **Runtime > Run all**. Figures and tables are saved in `figures/` and `reports/`.
