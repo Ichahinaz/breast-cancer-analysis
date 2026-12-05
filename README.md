@@ -57,14 +57,11 @@ Full report: [reports/report.pdf](reports/report.pdf)
 
 ```
 breast-cancer-analysis/
-├── data/
-│   ├── raw/          # original dataset (not tracked)
-│   └── processed/    # cleaned dataset
-├── notebooks/
-│   └── analysis.ipynb
-├── figures/          # exported figures
-├── reports/          # results tables and final report
+├── figures/                  # exported figures
+├── reports/                  # results table and report
+├── Breast_Cancer0.ipynb      # analysis notebook
 ├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
